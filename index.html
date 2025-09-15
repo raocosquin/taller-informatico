@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller de Informática</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #004aad;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background: #00357a;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px 0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #004aad;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    .btn {
+      display: inline-block;
+      background: #004aad;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #002f66;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Taller de Informática</h1>
+    <p>Aprende computación desde cero hasta avanzado</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#cursos">Cursos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <div class="card">
+      <h2>Bienvenido</h2>
+      <p>En nuestro taller aprenderás informática de manera práctica y sencilla. Ofrecemos cursos de ofimática, reparación de computadoras, programación y más.</p>
+      <a href="#cursos" class="btn">Ver Cursos</a>
+    </div>
+  </section>
+
+  <section id="cursos">
+    <div class="card">
+      <h2>Nuestros Cursos</h2>
+      <ul>
+        <li>Computación Básica</li>
+        <li>Ofimática (Word, Excel, PowerPoint)</li>
+        <li>Reparación y mantenimiento de PC</li>
+        <li>Programación para principiantes</li>
+        <li>Redes e Internet</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <div class="card">
+      <h2>Sobre Nosotros</h2>
+      <p>Somos un equipo de profesionales apasionados por la tecnología. Nuestro objetivo es enseñar informática a todas las edades de forma clara y entretenida.</p>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="card">
+      <h2>Contacto</h2>
+      <p>📍 Dirección: Av. Tecnológica 123, Ciudad Digital</p>
+      <p>📞 Teléfono: +51 987 654 321</p>
+      <p>📧 Correo: info@tallerinformatica.com</p>
+      <form onsubmit="enviarFormulario(event)">
+        <label>Nombre:</label><br>
+        <input type="text" required><br><br>
+        <label>Correo:</label><br>
+        <input type="email" required><br><br>
+        <label>Mensaje:</label><br>
+        <textarea required></textarea><br><br>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Taller de Informática. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    function enviarFormulario(event) {
+      event.preventDefault();
+      alert("¡Gracias por tu mensaje! Te contactaremos pronto.");
+    }
+  </script>
+</body>
+</html>
